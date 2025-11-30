@@ -1,7 +1,7 @@
 """
 PROJECT 1: HANDWRITTEN DIGIT RECOGNITION USING NEURAL NETWORK
 Author: ML Projects Collection
-Date: 2025
+
 
 AIM:
 To build an artificial neural network model that can accurately recognize 
